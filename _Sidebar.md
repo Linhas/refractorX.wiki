@@ -1,4 +1,4 @@
 # Refractor X 
- * [[my internal link|Home]]
- * [[my internal link|Game Concept]]
- * [[my internal link|Team]]
+ * [[Home|https://github.com/Linhas/refractorX/wiki/Home/]]
+ * [[Game Concept|https://github.com/Linhas/refractorX/wiki/GameConcept/]]
+ * [[Team|]]
