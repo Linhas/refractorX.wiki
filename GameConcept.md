@@ -15,3 +15,15 @@ Casual Players
 ## Target Platforms and System Requirements
 * PC/Windows
 * TBA
+## Goal
+To provide an interesting experience with a smooth setting to add to the player’s experience, through simple mechanics with a slow/medium pace having several puzzles increasing in difficulty each level.
+## Hook
+* Unique cloning mechanic combined with basic platformer mechanics
+* Puzzles get harder as the game progresses.
+## Gameplay
+Use of the cloning/time travel mechanic to help solve puzzles.
+Basic platformer mechanics (run, jump, activate buttons/levers)
+## Technologies
+Unity
+## Art and audio
+Minimalistic steampunk theme
