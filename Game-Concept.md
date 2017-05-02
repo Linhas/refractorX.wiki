@@ -16,10 +16,10 @@ Casual Players
 * PC/Windows
 * TBA
 ## Competitive Analysis
-[Chronotron](http://www.kongregate.com/games/scarybug/chronotron): Similar clone mechanic but without the having to go back to the start to use them. Some other mechanics included and in 3D. Different theme.
-[The Company of Myself](http://www.kongregate.com/games/2darray/the-company-of-myself): Similar clone mechanics but with more freedom to it. Have more mechanics and in 3D. Different theme.
-[Ratchet & Clank](https://www.youtube.com/watch?v=i2dl2b0ugIk&feature=youtu.be): A Crack In Time (time puzzles): Similar clone mechanics but without the timer and without the specific place to do the clones. A bit more simple in mechanics and in isometric perspective instead of 3rd person 3D.
-[Monument Valley](https://www.youtube.com/watch?v=wC1jHHF_Wjo): Minimalistic environment, clean graphics, puzzle solution by interaction with the environment. Different main gameplay mechanic and theme.
+[Chronotron](http://www.kongregate.com/games/scarybug/chronotron): Similar clone mechanic but without the having to go back to the start to use them. Some other mechanics included and in 3D. Different theme.  
+[The Company of Myself](http://www.kongregate.com/games/2darray/the-company-of-myself): Similar clone mechanics but with more freedom to it. Have more mechanics and in 3D. Different theme.  
+[Ratchet & Clank](https://www.youtube.com/watch?v=i2dl2b0ugIk&feature=youtu.be): A Crack In Time (time puzzles): Similar clone mechanics but without the timer and without the specific place to do the clones. A bit more simple in mechanics and in isometric perspective instead of 3rd person 3D.  
+[Monument Valley](https://www.youtube.com/watch?v=wC1jHHF_Wjo): Minimalistic environment, clean graphics, puzzle solution by interaction with the environment. Different main gameplay mechanic and theme.  
 ## Goal
 To provide an interesting experience with a smooth setting to add to the player’s experience, through simple mechanics with a slow/medium pace having several puzzles increasing in difficulty each level.
 ## Hook
