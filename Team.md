@@ -8,3 +8,6 @@ Sara Paiva - ei11074@fe.up.pt
 Audrey Martini Chiang - aud.martini@gmail.com  
 Federica Rho - federica.rho@mail.polimi.it  
 Mariachiara Manelli - manellimc@gmail.com  
+## Sound 
+Cristina Assunção -  
+Valter Abreu - 
